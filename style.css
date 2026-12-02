@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #222;
+    line-height: 1.9;
+    transition: background-color 0.4s;
+}
+header {
+    background: linear-gradient(135deg, #0f4c81, #1a7f8e);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+header h1 {
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+.student-name {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #ffe08a;
+}
+nav {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+}
+nav a {
+    color: #0f4c81;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+    font-size: 17px;
+}
+nav a:hover {
+    color: #e67e22;
+}
+main {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+.card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 22px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+.card h2 {
+    color: #0f4c81;
+    margin-bottom: 12px;
+    border-bottom: 3px solid #ffe08a;
+    padding-bottom: 8px;
+}
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    margin: 15px 0 5px;
+}
+.caption {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+}
+ul, ol {
+    padding-right: 22px;
+    margin: 10px 0;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+table th, table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+table th {
+    background-color: #0f4c81;
+    color: white;
+}
+.welcome-box {
+    text-align: center;
+    background: #fff3cd;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 22px;
+}
+button {
+    background-color: #0f4c81;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    margin: 5px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #e67e22;
+}
+#welcomeMsg {
+    font-size: 19px;
+    font-weight: bold;
+    color: #0f4c81;
+    margin: 12px 0;
+}
+footer {
+    background-color: #0f4c81;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+@media (max-width: 600px) {
+    header h1 { font-size: 26px; }
+    nav a { display: block; margin: 6px 0; }
+  }
